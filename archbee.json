@@ -1,6 +1,6 @@
 {
+  "docsPath": "./ST20GDL4",
   "$schema": "https://api.archbee.com/git-config-schema",
-  "docsPath": "./ENU",
   "structure": {
     "assets": "assets",
     "docsTree": []
